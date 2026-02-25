@@ -1,0 +1,51 @@
+UserId,Rank,AttractionId,Attraction,Model
+16,1,749,Tegenungan Waterfall,ItemBasedCosine
+16,2,737,Tanah Lot Temple,ItemBasedCosine
+16,3,650,Sanur Beach,ItemBasedCosine
+16,4,824,Uluwatu Temple,ItemBasedCosine
+16,5,673,Seminyak Beach,ItemBasedCosine
+90,1,640,Sacred Monkey Forest Sanctuary,ItemBasedCosine
+90,2,841,Waterbom Bali,ItemBasedCosine
+90,3,749,Tegenungan Waterfall,ItemBasedCosine
+90,4,737,Tanah Lot Temple,ItemBasedCosine
+90,5,650,Sanur Beach,ItemBasedCosine
+103,1,748,Tegalalang Rice Terrace,ItemBasedCosine
+103,2,650,Sanur Beach,ItemBasedCosine
+103,3,749,Tegenungan Waterfall,ItemBasedCosine
+103,4,737,Tanah Lot Temple,ItemBasedCosine
+103,5,824,Uluwatu Temple,ItemBasedCosine
+183,1,748,Tegalalang Rice Terrace,ItemBasedCosine
+183,2,841,Waterbom Bali,ItemBasedCosine
+183,3,824,Uluwatu Temple,ItemBasedCosine
+183,4,749,Tegenungan Waterfall,ItemBasedCosine
+183,5,673,Seminyak Beach,ItemBasedCosine
+194,1,640,Sacred Monkey Forest Sanctuary,ItemBasedCosine
+194,2,737,Tanah Lot Temple,ItemBasedCosine
+194,3,841,Waterbom Bali,ItemBasedCosine
+194,4,748,Tegalalang Rice Terrace,ItemBasedCosine
+194,5,673,Seminyak Beach,ItemBasedCosine
+228,1,748,Tegalalang Rice Terrace,ItemBasedCosine
+228,2,640,Sacred Monkey Forest Sanctuary,ItemBasedCosine
+228,3,824,Uluwatu Temple,ItemBasedCosine
+228,4,841,Waterbom Bali,ItemBasedCosine
+228,5,673,Seminyak Beach,ItemBasedCosine
+266,1,748,Tegalalang Rice Terrace,ItemBasedCosine
+266,2,737,Tanah Lot Temple,ItemBasedCosine
+266,3,650,Sanur Beach,ItemBasedCosine
+266,4,673,Seminyak Beach,ItemBasedCosine
+266,5,824,Uluwatu Temple,ItemBasedCosine
+382,1,748,Tegalalang Rice Terrace,ItemBasedCosine
+382,2,841,Waterbom Bali,ItemBasedCosine
+382,3,749,Tegenungan Waterfall,ItemBasedCosine
+382,4,650,Sanur Beach,ItemBasedCosine
+382,5,673,Seminyak Beach,ItemBasedCosine
+399,1,748,Tegalalang Rice Terrace,ItemBasedCosine
+399,2,841,Waterbom Bali,ItemBasedCosine
+399,3,824,Uluwatu Temple,ItemBasedCosine
+399,4,737,Tanah Lot Temple,ItemBasedCosine
+399,5,749,Tegenungan Waterfall,ItemBasedCosine
+408,1,748,Tegalalang Rice Terrace,ItemBasedCosine
+408,2,841,Waterbom Bali,ItemBasedCosine
+408,3,824,Uluwatu Temple,ItemBasedCosine
+408,4,737,Tanah Lot Temple,ItemBasedCosine
+408,5,673,Seminyak Beach,ItemBasedCosine
